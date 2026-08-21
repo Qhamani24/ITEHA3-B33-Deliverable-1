@@ -1,0 +1,29 @@
+﻿@model List<ITEHA3_B33_Deliverable_1.Models.StaffMemeber>
+
+<h2>Staff Members</h2>
+<a href="/Staff/Create">Add New Staff</a>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Full Name</th>
+        <th>Email</th>
+        <th>Position</th>
+        <th>Unit</th>
+        <th>Actions</th>
+    </tr>
+    @foreach (var staff in Model)
+    {
+        <tr>
+            <td>@staff.Id</td>
+            <td>@staff.FullName</td>
+            <td>@staff.Email</td>
+            <td>@staff.Position</td>
+            <td>@staff.Unit</td>
+            <td>
+                <a href="/Staff/Edit/@staff.Id">Edit</a> |
+                <a href="/Staff/Delete/@staff.Id">Delete</a>
+            </td>
+        </tr>
+    }
+</table>

@@ -1,0 +1,19 @@
+﻿@model ITEHA3_B33_Deliverable_1.Models.StaffMemeber
+
+<h2>Edit Staff Member</h2>
+<form method="post">
+    <input type="hidden" name="Id" value="@Model.Id" />
+    <label>Full Name:</label>
+    <input type="text" name="FullName" value="@Model.FullName" required />
+    <br />
+    <label>Email:</label>
+    <input type="email" name="Email" value="@Model.Email" required />
+    <br />
+    <label>Position:</label>
+    <input type="text" name="Position" value="@Model.Position" required />
+    <br />
+    <label>Unit:</label>
+    <input type="text" name="Unit" value="@Model.Unit" required />
+    <br />
+    <button type="submit">Update</button>
+</form>
